@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/HarshitaCyberNet/dsa-practice/tree/master/0002-add-two-numbers) |
 | [0092-reverse-linked-list-ii](https://github.com/HarshitaCyberNet/dsa-practice/tree/master/0092-reverse-linked-list-ii) |
 | [0138-copy-list-with-random-pointer](https://github.com/HarshitaCyberNet/dsa-practice/tree/master/0138-copy-list-with-random-pointer) |
 | [0234-palindrome-linked-list](https://github.com/HarshitaCyberNet/dsa-practice/tree/master/0234-palindrome-linked-list) |
@@ -110,5 +111,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/HarshitaCyberNet/dsa-practice/tree/master/0002-add-two-numbers) |
 | [0234-palindrome-linked-list](https://github.com/HarshitaCyberNet/dsa-practice/tree/master/0234-palindrome-linked-list) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/HarshitaCyberNet/dsa-practice/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
